@@ -12,7 +12,7 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        vidaenemigo[] enemigos = FindObjectsByType<vidaenemigo>();
+       enemigo[] enemigos = FindObjectsByType<enemigo>();
         enemigosRestantes = enemigos.Length;
         textoEnemigos.text = "Abuelas restantes: " + enemigosRestantes;
         cuboMeta.SetActive(false);

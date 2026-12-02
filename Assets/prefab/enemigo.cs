@@ -1,21 +1,27 @@
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.UIElements;
 
-public class vidaenemigo : MonoBehaviour
+public class enemigo : MonoBehaviour
 {
    private NavMeshAgent agent;
+  
     private CapsuleCollider collider;
     public int vida = 3;
     public Animator Animator;
     public float ataqueporsegundo = 1f;
     private float  proximoataque = 0f;
+    [SerializeField] private float velocidad = 3f;
     public Transform player;
-    
+   
+ 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
         collider = GetComponent<CapsuleCollider>();
+        agent.speed = velocidad;
     }
 
     // Update is called once per frame
@@ -33,8 +39,11 @@ public class vidaenemigo : MonoBehaviour
                 player.GetComponent<vidajugador>().recibirDaño(1);
                 Animator.SetTrigger("atacado");
             }
-           
-    }
+            if (agent.enabled && player != null)
+            {
+                agent.SetDestination(player.position);
+            }
+        }
 }
     public void recibirDaño(int daño)
     {

@@ -20,7 +20,7 @@ public class balas : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
-        vidaenemigo enemigo = collision.gameObject.GetComponent<vidaenemigo>();
+        enemigo enemigo = collision.gameObject.GetComponent<enemigo>();
         if (enemigo != null)
         {
             enemigo.recibirDaño(1);
