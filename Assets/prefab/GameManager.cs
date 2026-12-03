@@ -6,8 +6,10 @@ public class GameManager : MonoBehaviour
 {
     public TextMeshProUGUI textoEnemigos;
     public TextMeshProUGUI textoFinJuego;
+    public TextMeshProUGUI textoPuntuacion;
     public GameObject cuboMeta;
     private int enemigosRestantes;
+    public int puntuacion { get; private set; }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,6 +18,7 @@ public class GameManager : MonoBehaviour
         enemigosRestantes = enemigos.Length;
         textoEnemigos.text = "Abuelas restantes: " + enemigosRestantes;
         cuboMeta.SetActive(false);
+        ActualizarTextoPuntuacion();
     }
 
     // Update is called once per frame
@@ -34,6 +37,21 @@ public class GameManager : MonoBehaviour
             textoEnemigos.text = "¡ENTRA AL CUBO PARA ESCAPAR!";
         }
     }
+
+    public void SumarPuntos(int puntos)
+    {
+        puntuacion += puntos;
+        ActualizarTextoPuntuacion();
+    }
+
+    private void ActualizarTextoPuntuacion()
+    {
+        if (textoPuntuacion != null)
+        {
+            textoPuntuacion.text = "Puntos: " + puntuacion;
+        }
+    }
+
     public void GanarPartida()
     {
         textoFinJuego.gameObject.SetActive(true);

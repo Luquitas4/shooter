@@ -1,0 +1,34 @@
+{
+  // ---------------------------------------------------------------------------
+  // Unity + VS Code : limpieza de la vista del Explorador
+  //
+  // IMPORTANTE: "files.exclude" SOLO oculta entradas en el panel Explorador
+  // (y en Quick Open). NO borra archivos, NO los ignora para Unity y NO afecta
+  // al lenguaje C# (C# Dev Kit sigue leyendo los .csproj/.slnx del disco).
+  // ---------------------------------------------------------------------------
+  "files.exclude": {
+    // Carpetas generadas / cacheadas por el Editor de Unity
+    "**/Library": true,
+    "**/Temp": true,
+    "**/Logs": true,
+    "**/Obj": true,
+    "**/Builds": true,
+    "**/UserSettings": true,
+
+    // Archivos que Unity regenera solo (metadatos y proyectos autogenerados)
+    "**/*.meta": true,
+    "**/*.csproj": true,
+    "**/*.sln": true,
+    "**/*.slnx": true,
+
+    // Estado local de Visual Studio
+    "**/.vs": true
+  },
+
+  // ---------------------------------------------------------------------------
+  // Error Lens : baja la intensidad visual
+  // "none" evita pintar el fondo de toda la línea en rojo; queda el subrayado
+  // ondulado + el mensaje en gris al final de la línea.
+  // ---------------------------------------------------------------------------
+  "errorLens.messageBackgroundMode": "none"
+}

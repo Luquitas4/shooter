@@ -5,7 +5,6 @@ public class balas : MonoBehaviour
 {
     public float speed = 10f;
     public int rebotes = 2;
-    public 
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
