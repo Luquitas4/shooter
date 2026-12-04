@@ -1,0 +1,27 @@
+﻿44|/// resulting module will automatically have <see cref="DefaultInputActions"/> assigned to it.
+63|/// <seealso cref="AssignDefaultActions"/>
+86|///         DefaultInputActions defaultInputActions = new DefaultInputActions();
+88|///         uiModule.actionsAsset = defaultInputActions.asset;
+89|///         uiModule.leftClick = InputActionReference.Create(defaultInputActions.UI.Click);
+90|///         uiModule.scrollWheel = InputActionReference.Create(defaultInputActions.UI.ScrollWheel);
+1131|get => m_PointAction;
+1132|set => SwapAction(ref m_PointAction, value, m_ActionsHooked, m_OnPointDelegate);
+1517|static void ResetDefaultActions()
+1531|/// This instantiates <see cref="DefaultInputActions"/> and assigns it to <see cref="actionsAsset"/>. It also
+1535|/// it will automatically receive the default actions as part of its <c>OnEnable</c> method. Use <see cref="UnassignActions"/>
+1541|public void AssignDefaultActions()
+1546|defaultActions = new DefaultInputActions();
+1561|private static DefaultInputActions defaultActions;
+1575|/// <seealso cref="AssignDefaultActions"/>
+1579|public void UnassignActions()
+1609|protected override void Reset()
+1623|protected override void Awake()
+1639|protected override void OnEnable()
+1648|AssignDefaultActions();
+1668|UnassignActions();
+1674|private void ResetPointers()
+1692|return m_PointAction?.action == null
+1705|EnableInputAction(m_PointAction);
+1719|TryDisableInputAction(m_PointAction, true);
+2497|SetActionCallback(m_PointAction, m_OnPointDelegate, install);
+2584|[SerializeField, HideInInspector] private InputActionReference m_PointAction;

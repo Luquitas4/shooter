@@ -1,0 +1,44 @@
+﻿L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|176|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|305|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|407|m_Name: gamemanager
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|437|m_Script: {fileID: 11500000, guid: 4e736eca105d2554ea389f69f96000d8, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|898|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|902|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|906|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|910|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|914|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|918|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|922|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|926|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|930|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|934|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|938|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|942|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|946|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|950|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|954|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|958|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|962|- target: {fileID: 6790975469391985980, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|970|m_SourcePrefab: {fileID: 100100000, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|1181|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|1285|m_Name: Canvas
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2259|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2263|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2267|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2271|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2275|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2279|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2283|- target: {fileID: 4250448314347411511, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2287|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2291|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2295|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2299|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2303|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2307|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2311|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2315|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2319|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2323|- target: {fileID: 6158026634876184454, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2327|- target: {fileID: 6790975469391985980, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2335|m_SourcePrefab: {fileID: 100100000, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity|2440|m_Script: {fileID: 11500000, guid: 9904b08da0e1dfa4eb6b4dfbd7a3b8a7, type: 3}

@@ -1,0 +1,35 @@
+﻿L:\cosasluq\unity\shooter\Assets\Readme.asset
+L:\cosasluq\unity\shooter\Assets\Settings\DefaultVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Settings\Mobile_Renderer.asset
+L:\cosasluq\unity\shooter\Assets\Settings\Mobile_RPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Settings\PC_Renderer.asset
+L:\cosasluq\unity\shooter\Assets\Settings\PC_RPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Settings\SampleSceneProfile.asset
+L:\cosasluq\unity\shooter\Assets\Settings\UniversalRenderPipelineGlobalSettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\InputSystem\StarterAssets.inputsettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\UI\TouchScreenInputPanelSetting.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\DefaultVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\High_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\High_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Low_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Low_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Medium_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Medium_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Ultra_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Ultra_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very High_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very High_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very Low_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very Low_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsHDRPVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPGlobalSettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground\LightingData.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground\NavMesh-Environment.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\ThirdPersonController\Playground\LightingData.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\TutorialInfo\Readme.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\TMP Settings.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Style Sheets\Default Style Sheet.asset

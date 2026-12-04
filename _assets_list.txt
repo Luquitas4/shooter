@@ -1,0 +1,22 @@
+﻿L:\cosasluq\unity\shooter\Assets\prefab\balas.cs
+L:\cosasluq\unity\shooter\Assets\prefab\enemigo.cs
+L:\cosasluq\unity\shooter\Assets\prefab\GameManager.cs
+L:\cosasluq\unity\shooter\Assets\prefab\Meta.cs
+L:\cosasluq\unity\shooter\Assets\prefab\PlayerShooting.cs
+L:\cosasluq\unity\shooter\Assets\prefab\vidajugador.cs
+L:\cosasluq\unity\shooter\Assets\Scenes\SampleScene.unity
+L:\cosasluq\unity\shooter\Assets\Scripts\moneda.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\URPWizard\URPWizard.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\StarterAssetsDeployMenu.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\ThirdPersonStarterAssetsDeployMenu.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Common\BasicRigidBodyPush.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Scripts\FirstPersonController.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\InputSystem\StarterAssetsInputs.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\Utilities\MobileDisableAutoSwitchControls.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\TouchscreenInput.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\VirtualInput.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Scripts\ThirdPersonController.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\ThirdPersonController\Playground.unity
+L:\cosasluq\unity\shooter\Assets\TutorialInfo\Editor\ReadmeEditor.cs
+L:\cosasluq\unity\shooter\Assets\TutorialInfo\Readme.cs

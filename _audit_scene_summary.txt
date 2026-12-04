@@ -1,0 +1,209 @@
+﻿134|m_Name: textoenemigos
+135|m_TagString: Untagged
+176|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+177|m_Name:
+187|m_text: New Text
+271|m_Name: textovida
+272|m_TagString: Untagged
+305|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+306|m_Name:
+316|m_text: Vida:5
+407|m_Name: gamemanager
+408|m_TagString: Untagged
+437|m_Script: {fileID: 11500000, guid: 4e736eca105d2554ea389f69f96000d8, type: 3}
+438|m_Name:
+455|m_Name: Reflection Probe (1)
+456|m_TagString: Untagged
+523|propertyPath: m_Name
+527|propertyPath: m_RootOrder
+531|propertyPath: m_LocalScale.x
+535|propertyPath: m_LocalScale.y
+539|propertyPath: m_LocalScale.z
+543|propertyPath: m_LocalPosition.x
+547|propertyPath: m_LocalPosition.y
+551|propertyPath: m_LocalPosition.z
+555|propertyPath: m_LocalRotation.w
+559|propertyPath: m_LocalRotation.x
+563|propertyPath: m_LocalRotation.y
+567|propertyPath: m_LocalRotation.z
+571|propertyPath: m_LocalEulerAnglesHint.x
+575|propertyPath: m_LocalEulerAnglesHint.y
+579|propertyPath: m_LocalEulerAnglesHint.z
+586|m_SourcePrefab: {fileID: 100100000, guid: f0271df749728104eac22c3d897fd8ce, type: 3}
+602|m_Name: waypoint (1)
+603|m_TagString: Untagged
+634|m_Name: Light Probe Group (1)
+635|m_TagString: Untagged
+899|propertyPath: vida
+903|propertyPath: player
+907|propertyPath: velocidad
+911|propertyPath: m_LocalScale.x
+915|propertyPath: m_LocalScale.y
+919|propertyPath: m_LocalScale.z
+923|propertyPath: m_LocalPosition.x
+927|propertyPath: m_LocalPosition.y
+931|propertyPath: m_LocalPosition.z
+935|propertyPath: m_LocalRotation.w
+939|propertyPath: m_LocalRotation.x
+943|propertyPath: m_LocalRotation.y
+947|propertyPath: m_LocalRotation.z
+951|propertyPath: m_LocalEulerAnglesHint.x
+955|propertyPath: m_LocalEulerAnglesHint.y
+959|propertyPath: m_LocalEulerAnglesHint.z
+963|propertyPath: m_Name
+970|m_SourcePrefab: {fileID: 100100000, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+985|m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+986|m_Name:
+1019|m_Name: Reflection Probe
+1020|m_TagString: Untagged
+1083|m_Name: FirePoint
+1084|m_TagString: Untagged
+1114|m_Name: waypoint
+1115|m_TagString: Untagged
+1147|m_Name: finjuego
+1148|m_TagString: Untagged
+1181|m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+1182|m_Name:
+1192|m_text: VICTORIA
+1285|m_Name: Canvas
+1286|m_TagString: Untagged
+1300|m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+1301|m_Name:
+1317|m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+1318|m_Name:
+1386|propertyPath: m_LocalScale.x
+1390|propertyPath: m_LocalScale.y
+1394|propertyPath: m_LocalScale.z
+1398|propertyPath: m_LocalPosition.x
+1402|propertyPath: m_LocalPosition.y
+1406|propertyPath: m_LocalPosition.z
+1410|propertyPath: m_LocalRotation.w
+1414|propertyPath: m_LocalRotation.x
+1418|propertyPath: m_LocalRotation.y
+1422|propertyPath: m_LocalRotation.z
+1426|propertyPath: m_LocalEulerAnglesHint.x
+1430|propertyPath: m_LocalEulerAnglesHint.y
+1434|propertyPath: m_LocalEulerAnglesHint.z
+1438|propertyPath: m_Name
+1454|m_SourcePrefab: {fileID: 100100000, guid: b1787a7070753594996dac074aee4532, type: 3}
+1514|m_Script: {fileID: 11500000, guid: f38429e32da9a2446bec90fb01656bbe, type: 3}
+1515|m_Name:
+1554|m_Name: Cube
+1555|m_TagString: Untagged
+1662|m_Script: {fileID: 11500000, guid: 2c0cc131bd1503046a292d18fdaa6009, type: 3}
+1663|m_Name:
+1676|m_Name: Reflection Probe
+1677|m_TagString: Untagged
+1739|propertyPath: m_Enabled
+1743|propertyPath: StarterAssetsInputs
+1747|propertyPath: m_Enabled
+1751|propertyPath: m_LocalPosition.x
+1755|propertyPath: m_LocalPosition.y
+1759|propertyPath: m_LocalPosition.z
+1763|propertyPath: m_LocalRotation.w
+1767|propertyPath: m_LocalRotation.x
+1771|propertyPath: m_LocalRotation.y
+1775|propertyPath: m_LocalRotation.z
+1779|propertyPath: m_LocalEulerAnglesHint.x
+1783|propertyPath: m_LocalEulerAnglesHint.y
+1787|propertyPath: m_LocalEulerAnglesHint.z
+1791|propertyPath: m_Name
+1795|propertyPath: m_IsActive
+1799|propertyPath: m_Enabled
+1803|propertyPath: playerInput
+1810|m_SourcePrefab: {fileID: 100100000, guid: 7d001cacf887eb14cbf269a09e3ec3ba, type: 3}
+1820|propertyPath: m_RootOrder
+1824|propertyPath: m_LocalPosition.x
+1828|propertyPath: m_LocalPosition.y
+1832|propertyPath: m_LocalPosition.z
+1836|propertyPath: m_LocalRotation.w
+1840|propertyPath: m_LocalRotation.x
+1844|propertyPath: m_LocalRotation.y
+1848|propertyPath: m_LocalRotation.z
+1852|propertyPath: m_LocalEulerAnglesHint.x
+1856|propertyPath: m_LocalEulerAnglesHint.y
+1860|propertyPath: m_LocalEulerAnglesHint.z
+1864|propertyPath: m_Name
+1874|m_SourcePrefab: {fileID: 100100000, guid: 09aade0ecefd01e4b8f7661acf64f5c2, type: 3}
+1888|m_Name: moneda
+1889|m_TagString: Untagged
+1998|propertyPath: m_RootOrder
+2002|propertyPath: m_LocalPosition.x
+2006|propertyPath: m_LocalPosition.y
+2010|propertyPath: m_LocalPosition.z
+2014|propertyPath: m_LocalRotation.w
+2018|propertyPath: m_LocalRotation.x
+2022|propertyPath: m_LocalRotation.y
+2026|propertyPath: m_LocalRotation.z
+2030|propertyPath: m_LocalEulerAnglesHint.x
+2034|propertyPath: m_LocalEulerAnglesHint.y
+2038|propertyPath: m_LocalEulerAnglesHint.z
+2042|propertyPath: far clip plane
+2046|propertyPath: orthographic size
+2050|propertyPath: m_Name
+2054|propertyPath: m_IsActive
+2067|m_SourcePrefab: {fileID: 100100000, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+2082|m_Script: {fileID: 11500000, guid: c43383dd2504798439e5559e7a0f387d, type: 3}
+2083|m_Name:
+2098|m_Name: Lighting
+2099|m_TagString: Untagged
+2136|m_Name: Directional Light
+2137|m_TagString: Untagged
+2231|m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+2232|m_Name:
+2260|propertyPath: vida
+2264|propertyPath: estado
+2268|propertyPath: player
+2272|propertyPath: velocidad
+2276|propertyPath: waypoints.Array.size
+2280|propertyPath: 'waypoints.Array.data[0]'
+2284|propertyPath: 'waypoints.Array.data[1]'
+2288|propertyPath: m_LocalPosition.x
+2292|propertyPath: m_LocalPosition.y
+2296|propertyPath: m_LocalPosition.z
+2300|propertyPath: m_LocalRotation.w
+2304|propertyPath: m_LocalRotation.x
+2308|propertyPath: m_LocalRotation.y
+2312|propertyPath: m_LocalRotation.z
+2316|propertyPath: m_LocalEulerAnglesHint.x
+2320|propertyPath: m_LocalEulerAnglesHint.y
+2324|propertyPath: m_LocalEulerAnglesHint.z
+2328|propertyPath: m_Name
+2335|m_SourcePrefab: {fileID: 100100000, guid: 1f4ef1a83ddec5b4da16d17b32298f4b, type: 3}
+2345|propertyPath: m_Name
+2349|propertyPath: m_IsActive
+2353|propertyPath: m_RootOrder
+2357|propertyPath: m_LocalPosition.x
+2361|propertyPath: m_LocalPosition.y
+2365|propertyPath: m_LocalPosition.z
+2369|propertyPath: m_LocalRotation.w
+2373|propertyPath: m_LocalRotation.x
+2377|propertyPath: m_LocalRotation.y
+2381|propertyPath: m_LocalRotation.z
+2385|propertyPath: m_LocalEulerAnglesHint.x
+2389|propertyPath: m_LocalEulerAnglesHint.y
+2393|propertyPath: m_LocalEulerAnglesHint.z
+2403|m_SourcePrefab: {fileID: 100100000, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+2412|m_Script: {fileID: 11500000, guid: e087ecce43ebbff45a1b360637807d93, type: 3}
+2413|m_Name:
+2423|m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+2424|m_Name:
+2440|m_Script: {fileID: 11500000, guid: 9904b08da0e1dfa4eb6b4dfbd7a3b8a7, type: 3}
+2441|m_Name:
+2454|propertyPath: Target.TrackingTarget
+2458|propertyPath: Target.CustomLookAtTarget
+2462|propertyPath: m_Name
+2466|propertyPath: m_IsActive
+2470|propertyPath: m_RootOrder
+2474|propertyPath: m_LocalPosition.x
+2478|propertyPath: m_LocalPosition.y
+2482|propertyPath: m_LocalPosition.z
+2486|propertyPath: m_LocalRotation.w
+2490|propertyPath: m_LocalRotation.x
+2494|propertyPath: m_LocalRotation.y
+2498|propertyPath: m_LocalRotation.z
+2502|propertyPath: m_LocalEulerAnglesHint.x
+2506|propertyPath: m_LocalEulerAnglesHint.y
+2510|propertyPath: m_LocalEulerAnglesHint.z
+2514|propertyPath: m_Follow
+2523|m_SourcePrefab: {fileID: 100100000, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}

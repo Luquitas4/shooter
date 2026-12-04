@@ -1,0 +1,7 @@
+﻿15: companyName: DefaultCompany
+16: productName: shooter
+44: defaultScreenWidth: 1024
+45: defaultScreenHeight: 768
+46: defaultScreenWidthWeb: 960
+47: defaultScreenHeightWeb: 600
+935: activeInputHandler: 1

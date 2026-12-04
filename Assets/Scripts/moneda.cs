@@ -20,7 +20,7 @@ public class moneda : MonoBehaviour
         }
 
         recogida = true;
-        gameManager.SumarPuntos(puntos);
+        gameManager.SumarMonedas(puntos);
         Destroy(gameObject);
     }
 }

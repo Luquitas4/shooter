@@ -1,0 +1,1 @@
+﻿L:\cosasluq\unity\shooter\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\UI\InputSystemUIInputModule.cs.meta

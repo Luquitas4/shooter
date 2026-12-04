@@ -1,0 +1,7 @@
+﻿PATHS:
+GameManager(4e736eca): 1
+enemigo(f38429e3): 1
+moneda(3a51aff9): 0
+grannyPrefab(1f4ef1a8): 37
+balaPrefab(d5a20589): 1
+Lines: 2548

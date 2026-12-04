@@ -1,0 +1,85 @@
+﻿L:\cosasluq\unity\shooter\Assets\prefab\bala.prefab
+L:\cosasluq\unity\shooter\Assets\prefab\balas.cs
+L:\cosasluq\unity\shooter\Assets\prefab\enemigo.cs
+L:\cosasluq\unity\shooter\Assets\prefab\GameManager.cs
+L:\cosasluq\unity\shooter\Assets\prefab\Meta.cs
+L:\cosasluq\unity\shooter\Assets\prefab\monedas.prefab
+L:\cosasluq\unity\shooter\Assets\prefab\PlayerShooting.cs
+L:\cosasluq\unity\shooter\Assets\prefab\Sporty Granny 1.prefab
+L:\cosasluq\unity\shooter\Assets\prefab\vidajugador.cs
+L:\cosasluq\unity\shooter\Assets\Scenes\SampleScene.unity
+L:\cosasluq\unity\shooter\Assets\Scripts\MenuPrincipal.cs
+L:\cosasluq\unity\shooter\Assets\Scripts\moneda.cs
+L:\cosasluq\unity\shooter\Assets\Settings\DefaultVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Settings\Mobile_Renderer.asset
+L:\cosasluq\unity\shooter\Assets\Settings\Mobile_RPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Settings\PC_Renderer.asset
+L:\cosasluq\unity\shooter\Assets\Settings\PC_RPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Settings\SampleSceneProfile.asset
+L:\cosasluq\unity\shooter\Assets\Settings\UniversalRenderPipelineGlobalSettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\URPWizard\URPWizard.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\StarterAssetsDeployMenu.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Editor\ThirdPersonStarterAssetsDeployMenu.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Common\BasicRigidBodyPush.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Prefabs\MainCamera.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Prefabs\NestedParent_Unpack.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Prefabs\PlayerCapsule.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Prefabs\PlayerFollowCamera.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\FirstPersonController\Scripts\FirstPersonController.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\InputSystem\StarterAssets.inputsettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\InputSystem\StarterAssetsInputs.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Prefabs\EventSystem\UI_EventSystem.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Prefabs\UI_TouchScreenInput.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\Utilities\MobileDisableAutoSwitchControls.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\TouchscreenInput.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\Scripts\VirtualInput.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Mobile\UI\TouchScreenInputPanelSetting.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\DefaultVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\High_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\High_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Low_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Low_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Medium_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Medium_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Ultra_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Ultra_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very High_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very High_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very Low_PipelineAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\Settings\Very Low_PipelineAsset_ForwardRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\SpaceRobotKyle\Prefabs\KyleRobot.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\MainCamera.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\NestedParentArmature_Unpack.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\NestedParentCapsule_Unpack.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\PlayerArmature.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\PlayerCapsule.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Prefabs\PlayerFollowCamera.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Runtime\ThirdPersonController\Scripts\ThirdPersonController.cs
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Box_100x100x100_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Box_350x250x200_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Box_350x250x300_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Environment_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Ramp_100x100x200_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Ramp_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Stairs_200x100x200_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Stairs_650_400_300_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Structure_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Tunnel_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\Prefabs\Wall_Prefab.prefab
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsHDRPVolumeProfile.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPAsset.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPGlobalSettings.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\Environment\RenderPipelineProfiles\StarterAssetsURPRenderer.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground\LightingData.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground\NavMesh-Environment.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\FirstPersonController\Playground.unity
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\ThirdPersonController\Playground\LightingData.asset
+L:\cosasluq\unity\shooter\Assets\Starter Assets\Sample\ThirdPersonController\Playground.unity
+L:\cosasluq\unity\shooter\Assets\Starter Assets\TutorialInfo\Readme.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Style Sheets\Default Style Sheet.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\TMP Settings.asset
+L:\cosasluq\unity\shooter\Assets\TutorialInfo\Editor\ReadmeEditor.cs
+L:\cosasluq\unity\shooter\Assets\TutorialInfo\Readme.cs
+L:\cosasluq\unity\shooter\Assets\Readme.asset

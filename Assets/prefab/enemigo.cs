@@ -29,8 +29,11 @@ public class enemigo : MonoBehaviour
     [SerializeField] private Color colorSalvaje = Color.black;
     [SerializeField] private GameObject prefabMoneda;
     [Range(0f, 1f)]
-    [SerializeField] private float probabilidadMoneda = 0.25f;
+    [SerializeField] private float probabilidadMoneda = 0.8f;
+    [Min(1)]
+    [SerializeField] private int cantidadMonedas = 5;
     [SerializeField] private float alturaSpawnMoneda = 1f;
+    [SerializeField] private float separacionMonedas = 0.25f;
     private int vidaMaxima;
     private Estadoenemigo estadoAnterior;
     private Color colorOriginal;
@@ -286,8 +289,15 @@ public class enemigo : MonoBehaviour
             return;
         }
 
-        Vector3 posicionMoneda = transform.position + Vector3.up * alturaSpawnMoneda;
-        Instantiate(prefabMoneda, posicionMoneda, Quaternion.identity);
+        for (int i = 0; i < cantidadMonedas; i++)
+        {
+            Vector2 desplazamiento = Random.insideUnitCircle * separacionMonedas;
+            Vector3 posicionMoneda = transform.position
+                + Vector3.up * alturaSpawnMoneda
+                + new Vector3(desplazamiento.x, 0f, desplazamiento.y);
+
+            Instantiate(prefabMoneda, posicionMoneda, Quaternion.identity);
+        }
     }
 
     enum Estadoenemigo

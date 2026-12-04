@@ -1,0 +1,2 @@
+﻿L:\cosasluq\unity\shooter\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\PlayerInput\DefaultInputActions.inputactions
+L:\cosasluq\unity\shooter\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\PlayerInput\DefaultInputActions.inputactions.meta

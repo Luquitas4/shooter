@@ -1,0 +1,12 @@
+﻿L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt.meta
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Fonts\LiberationSans.ttf
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Fonts\LiberationSans.ttf.meta
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Drop Shadow.mat
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Drop Shadow.mat.meta
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Fallback.asset.meta
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Outline.mat
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF - Outline.mat.meta
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset
+L:\cosasluq\unity\shooter\Assets\TextMesh Pro\Resources\Fonts & Materials\LiberationSans SDF.asset.meta

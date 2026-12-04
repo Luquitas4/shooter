@@ -1,0 +1,36 @@
+﻿134|m_Name: textoenemigos
+177|m_Name:
+187|m_text: New Text
+214|m_fontSize: 36
+271|m_Name: textovida
+306|m_Name:
+316|m_text: Vida:5
+343|m_fontSize: 36
+407|m_Name: gamemanager
+438|m_Name:
+455|m_Name: Reflection Probe (1)
+602|m_Name: waypoint (1)
+634|m_Name: Light Probe Group (1)
+986|m_Name:
+1019|m_Name: Reflection Probe
+1083|m_Name: FirePoint
+1114|m_Name: waypoint
+1147|m_Name: finjuego
+1182|m_Name:
+1192|m_text: VICTORIA
+1219|m_fontSize: 36
+1285|m_Name: Canvas
+1301|m_Name:
+1318|m_Name:
+1515|m_Name:
+1554|m_Name: Cube
+1663|m_Name:
+1676|m_Name: Reflection Probe
+1888|m_Name: moneda
+2083|m_Name:
+2098|m_Name: Lighting
+2136|m_Name: Directional Light
+2232|m_Name:
+2413|m_Name:
+2424|m_Name:
+2441|m_Name:
