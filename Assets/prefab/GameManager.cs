@@ -95,7 +95,7 @@ public class GameManager : MonoBehaviour
         {
             if (cuboMeta != null)
             {
-                cuboMeta.SetActive(true); // ¡Aparece el cubo gigante!
+                cuboMeta.SetActive(true); // 
             }
 
             if (textoEnemigos != null)
