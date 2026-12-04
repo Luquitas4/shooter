@@ -18,7 +18,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float retrasoFinPartida = 1.2f;
     [SerializeField] private int costeCuracion = 2;
     [SerializeField] private int vidaPorCuracion = 1;
-    [SerializeField] private string escenaMenu = "MenuInicio";
+    [SerializeField] private string escenaMenu = "cosa1";
 
     // Claves de persistencia. MenuPrincipal lee las mismas para mostrar el récord.
     public const string ClavePuntajeMaximo = "PuntajeMaximo";
@@ -38,6 +38,11 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         Time.timeScale = 1f;
+
+        // Al entrar desde el menú el mouse queda libre (MenuPrincipal lo libera).
+        // Lo volvemos a encerrar acá porque StarterAssetsInputs solo lo hace en OnApplicationFocus.
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
 
         enemigo[] enemigos = FindObjectsByType<enemigo>();
         enemigosRestantes = enemigos.Length;

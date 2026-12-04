@@ -4,10 +4,12 @@ using TMPro;
 
 public class MenuPrincipal : MonoBehaviour
 {
-    [Tooltip("Nombre de la escena del juego tal como figura en el Build Settings (ej: Playground).")]
-    [SerializeField] private string escenaJuego = "Playground";
+    [Tooltip("Nombre de la escena del juego tal como figura en el Build Settings (ej: nivel 1).")]
+    [SerializeField] private string escenaJuego = "nivel 1";
     [Tooltip("Opcional: texto donde se muestra el récord guardado con PlayerPrefs.")]
     public TextMeshProUGUI textoRecord;
+    [Tooltip("Opcional: fade de música/menú antes de cargar la escena del juego (MenuJuice).")]
+    public MenuJuice juice;
 
     private void Awake()
     {
@@ -21,6 +23,18 @@ public class MenuPrincipal : MonoBehaviour
     {
         Time.timeScale = 1f;
 
+        // Con MenuJuice asignado, primero hace el fade-out y después carga la escena.
+        if (juice != null)
+        {
+            juice.IniciarTransicion(CargarEscenaJuego);
+            return;
+        }
+
+        CargarEscenaJuego();
+    }
+
+    private void CargarEscenaJuego()
+    {
         // 1) Cargamos por nombre de escena (debe estar en el Build Settings).
         if (!string.IsNullOrEmpty(escenaJuego) && Application.CanStreamedLevelBeLoaded(escenaJuego))
         {
