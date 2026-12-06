@@ -19,12 +19,15 @@ public class GameManager : MonoBehaviour
     [SerializeField] private int costeCuracion = 2;
     [SerializeField] private int vidaPorCuracion = 1;
     [SerializeField] private string escenaMenu = "cosa1";
+    [Tooltip("Texto del HUD mientras hay una oleada viva.")]
+    [SerializeField] private string textoOleada = "¡SOBREVIVE!";
 
     // Claves de persistencia. MenuPrincipal lee las mismas para mostrar el récord.
     public const string ClavePuntajeMaximo = "PuntajeMaximo";
     public const string ClaveKillsTotales = "KillsTotales";
 
     private int enemigosRestantes;
+    private int enemigosOleada;
     private int kills;
     private bool partidaTerminada;
     public int monedas { get; private set; }
@@ -33,6 +36,12 @@ public class GameManager : MonoBehaviour
 
     // true = victoria, false = derrota. La interfaz de juego se suscribe a este evento.
     public event Action<bool> PartidaTerminada;
+
+    // Se dispara cuando muere un enemigo, antes de evaluar si termino la oleada.
+    // El spawner de oleadas lo escucha para reponer enemigos a tiempo.
+    public event Action EnemigoEliminado;
+
+    public int EnemigosRestantes => enemigosRestantes;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -86,17 +95,37 @@ public class GameManager : MonoBehaviour
             IntentarCurarse();
         }
     }
-    public void RestarEnemigo()
+    public void RestarEnemigo(int puntos)
     {
+        // Una bala en vuelo puede matar a un enemigo después del final de partida.
+        if (partidaTerminada)
+        {
+            return;
+        }
+
         enemigosRestantes--;
         kills++;
+        SumarPuntos(puntos);
+
+        // Contador interno de la oleada: mientras queden abuelas de la oleada vivas
+        // la meta no se habilita, aunque el contador general haya llegado a cero.
+        if (enemigosOleada > 0)
+        {
+            enemigosOleada--;
+        }
+
+        // Antes de la comprobacion de fin de oleada: si un spawner repone enemigos,
+        // el contador vuelve a subir y no se activa la meta ni el aviso de escape.
+        EnemigoEliminado?.Invoke();
 
         if (textoEnemigos != null)
         {
-            textoEnemigos.text = "Abuelas restantes: " + enemigosRestantes;
+            textoEnemigos.text = enemigosOleada > 0
+                ? textoOleada + " Abuelas restantes: " + enemigosRestantes
+                : "Abuelas restantes: " + enemigosRestantes;
         }
 
-        if (enemigosRestantes <= 0)
+        if (enemigosRestantes <= 0 && enemigosOleada <= 0)
         {
             if (cuboMeta != null)
             {
@@ -122,6 +151,31 @@ public class GameManager : MonoBehaviour
         puntuacion += cantidad;
         ActualizarTextoPuntuacion();
         ActualizarInterfazMonedas();
+    }
+
+
+    // Los spawners avisan aca cuantos enemigos nuevos agregaron, asi siguen contando.
+    public void RegistrarEnemigos(int cantidad)
+    {
+        if (cantidad <= 0 || partidaTerminada)
+        {
+            return;
+        }
+
+        // Se suman al total y al contador interno de la oleada: la meta no se habilita
+        // hasta que no quede ninguna abuela de esta oleada viva.
+        enemigosRestantes += cantidad;
+        enemigosOleada += cantidad;
+
+        if (textoEnemigos != null)
+        {
+            textoEnemigos.text = textoOleada + " Abuelas restantes: " + enemigosRestantes;
+        }
+
+        if (cuboMeta != null)
+        {
+            cuboMeta.SetActive(false);
+        }
     }
 
     private void IntentarCurarse()
@@ -233,12 +287,11 @@ public class GameManager : MonoBehaviour
         if (panel != null)
         {
             panel.SetActive(true);
-           
         }
 
-
-        // Si no hay panel de derrota asignado, volvemos al menú automáticamente.
-        if (!victoria)
+        // Sin panel asignado no hay botón que pulsar: volvemos al menú en los dos
+        // resultados. Antes solo volvía al perder, así que ganar dejaba la partida trabada.
+        if (panel == null)
         {
             VolverAlMenu();
         }

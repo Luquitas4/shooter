@@ -8,6 +8,8 @@ using UnityEngine;
 public class MenuJuice : MonoBehaviour
 {
     [Header("Música de fondo")]
+    [Tooltip("Clip de música (arrastrá acá el .ogg). Si no hay AudioSource en el objeto, se crea solo.")]
+    [SerializeField] private AudioClip clipMusica;
     [Tooltip("AudioSource de la música del menú. Si queda vacío, se usa el AudioSource de este mismo objeto.")]
     [SerializeField] private AudioSource musica;
     [Range(0f, 1f)]
@@ -50,12 +52,31 @@ public class MenuJuice : MonoBehaviour
             musica = GetComponent<AudioSource>();
         }
 
+        // Si sólo asignaron el clip, creamos el AudioSource. Antes, sin AudioSource,
+        // la música quedaba muda sin ningún error en consola (parecía que Unity ignoraba el .ogg).
+        if (musica == null && clipMusica != null)
+        {
+            musica = gameObject.AddComponent<AudioSource>();
+        }
+
         if (musica != null)
         {
-            musica.loop = true;
-            musica.playOnAwake = false;
-            musica.volume = 0f;
-            musica.Play();
+            if (musica.clip == null)
+            {
+                musica.clip = clipMusica;
+            }
+
+            if (musica.clip != null)
+            {
+                musica.loop = true;
+                musica.playOnAwake = false;
+                musica.volume = 0f;
+                musica.Play();
+            }
+            else
+            {
+                Debug.LogWarning("MenuJuice: no hay Audio Clip asignado, la música del menú no va a sonar.", this);
+            }
         }
 
         if (grupoMenu != null)
